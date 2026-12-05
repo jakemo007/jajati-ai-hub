@@ -11,7 +11,7 @@ campaign: ep15_resume_bullets
 notebook:
   file: 'ep15-project-resume-bullets-explained.ipynb'
   about: 'Ek chhota bullet checker: har project bullet mein verb, number aur tareeka dekho (3 mein se kitne), aur aisa number pakdo jo tumhare facts mein hai hi nahi (AI wale bullet ka 40). Phir 20 sawalon ke test se apna number naapo (18 sahi, 90%).'
-relatedPrompts: [chatgpt-resume-prompt, say-i-dont-know-prompt, ask-me-3-questions-first]
+relatedPrompts: [chatgpt-resume-prompt, say-i-dont-know-prompt, ask-me-3-questions-first, cover-letter-prompt]
 sources:
   - label: 'Laszlo Bock, the X-Y-Z resume formula (his personal advice; text via Auburn University)'
     url: 'https://harbert.auburn.edu/blogs/school-of-accountancy/better-resume-formula.html'

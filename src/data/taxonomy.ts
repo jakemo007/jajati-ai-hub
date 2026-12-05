@@ -16,7 +16,7 @@ export const PROMPT_CATEGORIES = {
   'fact-checking': { label: 'Fact-checking', blurb: 'Lines that make AI admit when it does not know.' },
   'image-generation': { label: 'Image Generation', blurb: 'Prompts for image tools.' },
   'video-generation': { label: 'Video Generation', blurb: 'Prompts for video tools.' },
-  coding: { label: 'Coding and Development', blurb: 'Prompts for code and developers.' },
+  coding: { label: 'Coding and Development', blurb: 'Debug, explain, test and review code; SQL help.' },
 } as const;
 
 export type PromptCategoryId = keyof typeof PROMPT_CATEGORIES;

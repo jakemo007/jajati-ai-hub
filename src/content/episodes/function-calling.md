@@ -11,7 +11,7 @@ campaign: ep19_function_calling
 notebook:
   file: 'ep19-function-calling-explained.ipynb'
   about: 'Ek toy model aur do tools (get_weather, book_slot). Model sirf call likhta hai, aur LOG dikhata hai ki kuch nahi chala. Phir tumhara code call check karke chalata hai, result wapas bhejta hai, aur "kal" jaisa galat argument rok deta hai. Aakhir mein apna tool jodkar khud chalao.'
-relatedPrompts: [interview-practice-prompt, ask-me-3-questions-first, say-i-dont-know-prompt]
+relatedPrompts: [interview-practice-prompt, ask-me-3-questions-first, say-i-dont-know-prompt, debug-error-message-prompt]
 sources:
   - label: 'OpenAI: Function calling'
     url: 'https://developers.openai.com/api/docs/guides/function-calling'

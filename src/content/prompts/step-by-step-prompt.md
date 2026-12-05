@@ -16,7 +16,7 @@ added: 2026-11-06
 order: 8
 resource: chatgpt-prompt-cheatsheet
 relatedEpisodes: [prompt-engineering]
-relatedPrompts: [role-context-task-format, explain-in-3-steps]
+relatedPrompts: [role-context-task-format, debug-error-message-prompt, sql-query-help-prompt, explain-in-3-steps]
 video:
   youtube: 'https://www.youtube.com/shorts/kHaRG06jrrM'
   instagram: 'https://www.instagram.com/reel/DfaHvKvixjC/'

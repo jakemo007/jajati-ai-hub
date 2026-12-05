@@ -11,7 +11,7 @@ campaign: ep18_evals
 notebook:
   file: 'ep18-evals-explained.ipynb'
   about: 'Ek nakli college help-desk (10 facts) aur uske bot ke do toy prompt. Library ke ek sawaal par naya prompt accha lagta hai, par 10 test sawaal par purana 9/10 aur naya 6/10. Phir grader badlo, ek fix karo, aur ek user ki shikayat ko naya test banao. Aakhir mein apna sawaal jodkar khud chalao.'
-relatedPrompts: [say-i-dont-know-prompt, source-for-every-fact-prompt, interview-practice-prompt]
+relatedPrompts: [say-i-dont-know-prompt, source-for-every-fact-prompt, interview-practice-prompt, write-unit-tests-prompt]
 sources:
   - label: 'OpenAI: Evaluation best practices'
     url: 'https://developers.openai.com/api/docs/guides/evaluation-best-practices'

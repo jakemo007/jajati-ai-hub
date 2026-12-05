@@ -19,7 +19,7 @@ featured: true
 order: 2
 resource: chatgpt-prompt-cheatsheet
 relatedEpisodes: [prompt-engineering, resume-bullets-from-projects]
-relatedPrompts: [interview-practice-prompt, role-context-task-format]
+relatedPrompts: [interview-practice-prompt, cover-letter-prompt, project-report-outline-prompt, role-context-task-format]
 video:
   youtube: 'https://www.youtube.com/shorts/kHaRG06jrrM'
   instagram: 'https://www.instagram.com/reel/DfaHvKvixjC/'

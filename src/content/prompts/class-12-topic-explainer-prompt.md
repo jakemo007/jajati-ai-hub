@@ -22,7 +22,7 @@ featured: true
 order: 4
 resource: chatgpt-prompt-cheatsheet
 relatedEpisodes: [prompt-engineering, hallucination, ai-se-padhai]
-relatedPrompts: [explain-in-3-steps, quiz-me-prompt]
+relatedPrompts: [explain-in-3-steps, quiz-me-prompt, study-plan-prompt]
 ---
 
 ## Kab use karein

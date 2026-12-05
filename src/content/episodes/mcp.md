@@ -11,7 +11,7 @@ campaign: ep20_mcp
 notebook:
   file: 'ep20-mcp-explained.ipynb'
   about: 'Teen nakli apps aur chaar nakli tools: bina standard 12 connectors, MCP ke saath 7. Ek toy weather server jo tools/list aur tools/call ka jawab deta hai, ek client function jo har app use karta hai, ek calendar server jo bina app badle judta hai, aur ek gate jo book_slot se pehle user se poochhta hai. Aakhir mein apna server jodkar khud chalao.'
-relatedPrompts: [interview-practice-prompt, ask-me-3-questions-first, say-i-dont-know-prompt]
+relatedPrompts: [interview-practice-prompt, ask-me-3-questions-first, say-i-dont-know-prompt, code-review-prompt]
 sources:
   - label: 'Model Context Protocol: Specification'
     url: 'https://modelcontextprotocol.io/specification/latest'

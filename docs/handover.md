@@ -36,7 +36,7 @@ and `.env*`, and `npm run check:dist` fails if a DM, ledger or `.env` file, an e
 
 **Made for the site:** 4 social preview images (`public/og/`), favicons, and the typed text of each sheet on its page.
 
-## Published prompts (15)
+## Published prompts (23)
 
 | Prompt page `/prompts/<slug>/` | Category | Source |
 | --- | --- | --- |
@@ -55,8 +55,16 @@ and `.env*`, and `npm run check:dist` fails if a DM, ledger or `.env` file, an e
 | `say-i-dont-know-prompt` ★ | Fact-checking | SACH sheet, copy-paste line |
 | `source-for-every-fact-prompt` | Fact-checking | SACH sheet, copy-paste line |
 | `answer-only-from-document-prompt` | Fact-checking | SACH sheet, copy-paste line |
+| `debug-error-message-prompt` | Coding | Written for this site (Dec 2026) |
+| `explain-code-line-by-line-prompt` | Coding | Written for this site (Dec 2026) |
+| `write-unit-tests-prompt` | Coding | Written for this site (Dec 2026) |
+| `sql-query-help-prompt` | Coding | Written for this site (Dec 2026) |
+| `code-review-prompt` | Coding | Written for this site (Dec 2026) |
+| `project-report-outline-prompt` | Education | Written for this site (Dec 2026) |
+| `cover-letter-prompt` | Resume and career | Written for this site (Dec 2026) |
+| `study-plan-prompt` | Education | Written for this site (Dec 2026) |
 
-★ = featured (shown under Popular). Every prompt text is taken from the sheets or scripts. No example outputs are shown,
+★ = featured (shown under Popular). The first 15 prompt texts are taken from the sheets or scripts; the 8 added on 4 Dec 2026 (coding, project report, cover letter, study plan) are written for this site. No example outputs are shown,
 because none were saved; each prompt page says so instead of inventing one.
 
 ## Published episodes (11)
