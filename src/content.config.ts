@@ -40,6 +40,8 @@ const prompts = defineCollection({
     /** Where the prompt comes from, shown on the page. */
     source: z.object({ label: z.string(), note: z.string().optional() }),
     added: z.coerce.date(),
+    /** When the Reel or Short with this prompt goes live. The home page lists it under "From the videos" only from then on. */
+    videoAt: z.coerce.date().optional(),
     featured: z.boolean().default(false),
     order: z.number().default(100),
     resource: reference('resources').optional(),

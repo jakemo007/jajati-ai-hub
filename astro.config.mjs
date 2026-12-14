@@ -19,6 +19,21 @@ export const SHORT_LINKS = {
   '/sach': '/free-resources/ai-hallucination-cheatsheet/',
   '/rag': '/free-resources/rag-notebooklm-cheatsheet/',
   '/system': '/free-resources/system-prompt-cheatsheet/',
+  // One per Reel/Short (Dec 2026): the page with that video's prompt.
+  '/ppt': '/prompts/ppt-outline-prompt/',
+  '/sticker': '/prompts/transparent-sticker-prompt/',
+  '/polaroid': '/prompts/childhood-polaroid-prompt/',
+  '/quiz': '/prompts/notes-to-quiz-prompt/',
+  '/xmas': '/prompts/christmas-ai-photo-prompt/',
+  '/birthday': '/prompts/birthday-album-page-prompt/',
+  '/linkedin': '/prompts/linkedin-headshot-prompt/',
+  '/email': '/prompts/internship-cold-email-prompt/',
+  '/restore': '/prompts/old-photo-restore-prompt/',
+  '/kurta': '/prompts/festive-kurta-photo-prompt/',
+  '/anime': '/prompts/anime-profile-picture-prompt/',
+  '/balcony': '/prompts/balcony-makeover-prompt/',
+  '/2027': '/prompts/new-year-2027-poster-prompt/',
+  '/budget': '/prompts/salary-budget-prompt/',
 };
 
 // The blog index is noindex while it has no published posts, so it stays out of the sitemap too.

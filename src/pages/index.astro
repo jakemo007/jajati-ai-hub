@@ -18,6 +18,10 @@ const resources = await getResources();
 const featured = resources[0]!;
 const prompts = await getPrompts();
 const popular = prompts.filter((p) => p.data.featured).slice(0, 6);
+// Prompts from the Reels and Shorts, newest video first. A small script below hides the ones whose video is not live yet.
+const fromVideos = prompts
+  .filter((p) => p.data.videoAt)
+  .sort((a, b) => b.data.videoAt!.getTime() - a.data.videoAt!.getTime());
 const episodes = await getEpisodes();
 const published = episodes.filter((e) => e.data.status === 'published');
 const latestEpisodes = [...published].reverse().slice(0, 3);
@@ -78,6 +82,13 @@ const jsonLd = [
           <a href="/prompts/" class="btn btn-primary">Explore Free Prompts <ArrowRight size={18} aria-hidden="true" /></a>
           <a href="/episodes/" class="btn btn-secondary">Start Learning AI</a>
         </div>
+        {
+          fromVideos.length > 0 && (
+            <p class="mt-4 text-sm text-muted" data-video-jump>
+              Reel ya Short dekh ke aaye? <a href="#from-videos">Video wala prompt yahan hai</a>.
+            </p>
+          )
+        }
       </div>
 
       <aside class="card overflow-hidden" aria-labelledby="featured-title" data-section="home_featured">
@@ -112,6 +123,43 @@ const jsonLd = [
       </aside>
     </div>
   </section>
+
+  <!-- 1b. Prompts from the Reels and Shorts ("link in bio" visitors land here) -->
+  {
+    fromVideos.length > 0 && (
+      <section id="from-videos" class="container-ja mt-10 scroll-mt-20" aria-labelledby="videos-title" data-video-prompts>
+        <p class="eyebrow">From the videos</p>
+        <h2 id="videos-title" class="mt-1 text-2xl font-bold md:text-3xl">
+          Reel ya Short dekh ke aaye? Pura prompt yahan hai
+        </h2>
+        <p class="mt-1 text-muted">Har video ka prompt, aur saath mein 3 aur. Copy karo, apni photo ya topic daalo.</p>
+        <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {fromVideos.map((p) => (
+            <li class="contents" data-live={p.data.videoAt!.toISOString()}>
+              <PromptCard prompt={p} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+  <script is:inline>
+    (() => {
+      // Show only prompts whose video is already live, newest 6. Without JavaScript all of them stay visible.
+      const s = document.querySelector('[data-video-prompts]');
+      if (!s) return;
+      const now = Date.now();
+      let shown = 0;
+      for (const li of s.querySelectorAll('li[data-live]')) {
+        if (Date.parse(li.dataset.live) > now || shown >= 6) li.style.display = 'none';
+        else shown++;
+      }
+      if (!shown) {
+        s.style.display = 'none';
+        document.querySelector('[data-video-jump]')?.style.setProperty('display', 'none');
+      }
+    })();
+  </script>
 
   <!-- 2. Popular prompts -->
   <section class="container-ja mt-14" aria-labelledby="popular-title">
