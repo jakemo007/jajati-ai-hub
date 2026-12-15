@@ -35,6 +35,7 @@ export const SHORT_LINKS = {
   '/2027': '/prompts/new-year-2027-poster-prompt/',
   '/budget': '/prompts/salary-budget-prompt/',
   '/double': '/prompts/double-exposure-photo-prompt/',
+  '/wrapped': '/prompts/chatgpt-2026-wrapped-prompt/',
 };
 
 // The blog index is noindex while it has no published posts, so it stays out of the sitemap too.
